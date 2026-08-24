@@ -1,0 +1,8 @@
+- En tant qu'utilisateur, je veux une page d'accueil dans le but d'acceder aux fonctionnalités
+- En tant qu'utilisateur, je veux acceder a la liste des promos
+- En tant qu'utilisateur, je veux acceder au detail d'une promo dans le but de voir la liste des etudiants
+- En tant qu'utilisateur, je veux acceder a la liste exhaustive des etudiants
+- En tant qu'utilisateur, je veux acceder au detail d'un etudiant
+- En tant qu'utilisateur, je veux acceder a un site accessible pour differents handicaps
+- V2 : En tant qu'admin, je veux modifier les infos d'une promo
+- V2 : En tant qu'admin, je veux modifier les infos d'un etudiant
